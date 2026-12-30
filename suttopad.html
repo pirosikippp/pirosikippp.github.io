@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>すっとパッド</title>
+<meta name="description" content="画面の端からスワイプして出すランチャーです。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="すっとパッド">
+<meta property="og:description" content="画面の端からスワイプして出すランチャーです。">
+<meta property="og:url" content="https://pirosikippp.github.io/suttopad.html">
+<meta property="og:image" content="https://pirosikippp.github.io/img/og-suttopad.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/me.webp">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>
+:root{--ink:#15110f;--mint:#d8efe6;--y:#ffd21f}
+*{box-sizing:border-box;min-width:0}
+body{color-scheme:light;margin:0;background:var(--mint);color:var(--ink);font:500 16px/1.75 "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{font-family:"Dela Gothic One","Noto Sans CJK JP",sans-serif;font-weight:400;line-height:1.2;word-break:auto-phrase}h1{word-break:keep-all}
+h1{font-size:clamp(44px,8vw,92px)}h2{font-size:clamp(28px,4vw,46px);margin-bottom:22px}h3{font-size:21px;margin-bottom:6px}
+a{color:inherit}img{display:block;width:100%}
+.pad{padding-inline:max(16px,4vw)}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;background:var(--ink);color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.btn:hover{background:var(--y);color:var(--ink)}
+:focus-visible{outline:4px solid #2f6bff;outline-offset:3px}
+.bar{background:var(--ink);color:#fff}.bar a{display:inline-flex;min-height:52px;align-items:center;font-weight:700;text-decoration:none}.bar a:hover{color:var(--y)}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.top .t{padding-block:36px}.top .t p{font-weight:700;margin:12px 0 24px;font-size:18px}.top small{display:block;margin-top:14px;font-size:14px}
+.top img{height:100%;min-height:360px;object-fit:cover;object-position:60% 50%}
+section{padding-block:clamp(40px,6vw,76px)}
+.how{background:var(--y)}.how div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.put{background:var(--ink);color:#fff}
+.put ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.put li{background:#fff;color:var(--ink);font-weight:700;padding:10px 18px}
+.put p{margin-top:22px;max-width:44em}
+.ok{background:#fff}.ok dl>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 28px;padding-block:16px;border-top:3px solid var(--ink)}.ok dt{font-weight:700}.ok .no{margin-top:20px;font-weight:700}
+ol{margin:0;padding-left:1.4em;max-width:44em}li{margin-bottom:8px}
+@media(max-width:760px){.top,.how div,.ok dl>div{grid-template-columns:minmax(0,1fr)}.top img{min-height:0;aspect-ratio:3/2}}
+</style>
+</head>
+<body>
+<div class="bar pad"><a href="index.html">ぴろしき。のページへ</a></div>
+<div class="top"><div class="t pad"><h1>すっと<wbr>パッド</h1><p>画面の端からスワイプして出すランチャーです。</p><a class="btn" href="suttopad-0.1.0.apk" download>無料で入れる</a><small>バージョン 0.1.0／Android 8.0以上／276KB</small></div><img src="img/suttopad.webp" alt="スマホの端から指を滑らせ、並んだアイコンの1つを選んでいる絵"></div>
+<section class="how pad"><h2>使い方</h2><div>
+<article><h3>滑らせて、離す</h3><p>画面の端から内側へスワイプするとパッドが出ます。指を離さずにアイコンまで滑らせて離すと、そのアプリが開きます。</p></article>
+<article><h3>出して、タップ</h3><p>スワイプしてすぐ指を離すと、パッドが残ります。アイコンをタップで開き、外をタップで閉じます。</p></article>
+<article><h3>長押しで、入れ替え</h3><p>マスの上で指を止めるとリングが一周します。そのまま離すと編集、別のマスまで動かすと入れ替えです。</p></article>
+</div></section>
+<section class="put pad"><h2>マスに置けるもの</h2><ul><li>アプリ</li><li>アプリ内ショートカット</li><li>Webサイト</li><li>電話をかける</li><li>フォルダ</li><li>戻る・ホーム</li><li>通知欄</li><li>スクショ</li><li>画面ロック</li><li>ライト</li></ul><p>つまみは右端と左端に、上下2つずつ。つまみごとに中身・位置・大きさ・背景を変えられます。設定はファイルに書き出して、機種変更のときに戻せます。</p></section>
+<section class="ok pad"><h2>必要な許可と、その理由</h2><dl>
+<div><dt>他のアプリの上に重ねて表示</dt><dd>どのアプリの上でもパッドを出すために必要です。</dd></div>
+<div><dt>通知</dt><dd>動いていることを通知欄に出します。これがないと、スマホに止められやすくなります。</dd></div>
+<div><dt>電話(使う人だけ)</dt><dd>タップしてすぐ電話をかけるために使います。許可しない場合は、番号の入った電話アプリが開きます。</dd></div>
+<div><dt>ユーザー補助(使う人だけ)</dt><dd>戻る・ホーム・スクショなどのマスに使います。画面の内容は読み取りません。</dd></div>
+</dl><p class="no">インターネットに接続する許可は、アプリに入っていません。</p></section>
+<section class="pad"><h2>入れ方</h2><ol><li>上の「無料で入れる」から、APKファイルをダウンロードします。</li><li>開くと「不明なアプリ」の確認が出ます。Google Playを通していないためです。使っているブラウザに許可を出してください。</li><li>アプリを開くと、3つの準備が順番に出ます。</li><li>つまみが反応しなくなったら、アプリの中の「止められないようにする設定」を見てください。Xiaomiなどでは、ここの設定が必要です。</li></ol></section>
+<div class="bar pad"><a href="https://x.com/pirosikippp">困ったときは X @pirosikippp へ</a></div>
+</body>
+</html>
