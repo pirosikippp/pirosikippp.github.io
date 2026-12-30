@@ -217,7 +217,7 @@ const WORKS=[
  {n:'モーションレシピ',k:2,p:'Premiere Proの動きと文字を作る。',i:'motion',u:GH+'motion-recipe/',b:'#d9b36a',go:'使う'},
  {n:'LiveSched',k:3,p:'登録したチャンネルの配信予定を見やすく。',u:'https://liveschedforweb.netlify.app/',i:'livesched',b:'#5b2bb5',f:'#fff',go:'ひらく'},
  {n:'Thumbra',k:2,p:'サムネイルを作る。試用版。',i:'thumbra',u:'https://thumbnail-studio.thumbra.workers.dev/',b:'#2f6bff',f:'#fff',go:'試す'},
- {n:'Disこん！',k:0,p:'好きなアイコンが、Discordの声で動く。',i:'discon',b:'#ff3d8b',c:'h',go:'リンク待ち'},
+ {n:'Disこん！',k:0,p:'好きなアイコンが、Discordの声で動く。',i:'discon',u:GH+'discon/',b:'#ff3d8b',c:'h',go:'使う'},
  {n:'すっとパッド',k:3,p:'画面の端から、すっと出す。',i:'suttopad',u:'suttopad.html',b:'#d8efe6',c:'h',go:'使う'}];
 const wrap=(w,cls,h)=>w.u?`<a class="${cls}" style="--b:${w.b};--f:${w.f||'#15110f'}" href="${w.u}">${h}</a>`:`<div class="c ${cls}" style="--b:${w.b};--f:${w.f||'#15110f'}">${h}</div>`;
 const bg=w=>w.i?`background-image:url(img/${w.i}.webp)`:`background:${w.b}`;
