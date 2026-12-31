@@ -134,8 +134,8 @@ nav{display:flex;gap:22px}
 .ninja h2{writing-mode:vertical-rl;font-size:clamp(44px,7vw,84px);margin-bottom:24px}
 .ninja p{max-width:18em}
 #ninja{height:min(74vh,640px);min-height:440px}
-#ninja>div{display:grid;place-items:center;height:100%;background:url(img/ninja.webp) center/cover;font-weight:700}
-#ninja>div span{background:#ffd21f;color:var(--ink);padding:12px 22px}
+#ninja>a{display:grid;place-items:center;height:100%;background:url(img/ninja.webp) center/cover;font-weight:700}
+#ninja>a span{background:#ffd21f;color:var(--ink);padding:12px 22px}
 @media(max-width:700px){.ninja{grid-template-columns:minmax(0,1fr)}.ninja h2{writing-mode:horizontal-tb;margin-bottom:10px}.ninja div.t{padding-block:28px 20px}#ninja{height:520px}}
 footer{background:var(--pink);padding-block:clamp(40px,6vw,80px) 28px}
 .me{display:flex;align-items:center;gap:22px;margin-bottom:28px}
@@ -149,7 +149,7 @@ footer small{display:block;margin-top:28px;font-size:14px}
 </style>
 <section class="ninja" id="shinobi">
   <div class="t pad"><h2>車窓の忍者</h2><p>大晦日。おばあちゃんちに着くまで、窓の外をながめる。</p></div>
-  <div id="ninja" title="車窓の忍者"><div><span>準備中</span></div></div>
+  <div id="ninja" title="車窓の忍者"><a href="ninja/"><span>窓の外をながめる</span></a></div>
 </section>
 </main>
 <footer class="pad">
@@ -210,7 +210,7 @@ const WORKS=[
  {n:'ボヨンバトル',k:1,p:'弾んで、ぶつけて、落としあえ！',i:'boyon',u:GH+'boyon-battle/',b:'#ffd21f',c:'w',go:'遊ぶ'},
  {n:'勝手に五七五',k:0,p:'迷惑な話です。',i:'575',u:BP+'9015858',b:'#24365c',f:'#fff',c:'tall',go:'BOOTH'},
  {n:'サイレントナイト',k:1,p:'男だけがわかる空気感。',i:'silent',u:GH+'seiya-no-shobenki/',b:'#0f5a44',f:'#fff',c:'w',go:'遊ぶ'},
- {n:'車窓の忍者',k:1,p:'大晦日。窓の外をながめる。',u:'#shinobi',i:'ninja',b:'#211a2b',f:'#fff3d8',go:'準備中'},
+ {n:'車窓の忍者',k:1,p:'大晦日。窓の外をながめる。',u:'ninja/',i:'ninja',b:'#211a2b',f:'#fff3d8',go:'遊ぶ'},
  {n:'コメントスロット',k:0,p:'コメントした3人がそろうと、回る。',i:'slot',u:BP+'9001638',b:'#111',f:'#fff',go:'BOOTH'},
  {n:'外郎売チャレンジ',k:1,p:'噛まずに言えたら大喝采！',i:'uirou',u:GH+'uirouri-test/',b:'#ffd0dd',go:'声を出す'},
  {n:'コメント参加型大喜利',k:0,p:'コメントで答えて、めくって、投票！',i:'ogiri',u:BP+'9001240',b:'#f3dcfb',go:'BOOTH'},
