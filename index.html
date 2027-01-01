@@ -82,7 +82,7 @@ nav{display:flex;gap:22px}
 <section class="top1" id="top1">
   <div id="demo" title="コメント崩し"><img src="img/kuzushi.webp" alt="コメント崩しの紹介画像。虹色のブロックを、名前のついた玉が壊している"></div>
   <div class="t pad">
-    <p class="tag">いちばん人気</p>
+    <p class="tag">いちばん人気のわんコメツール</p>
     <h2>コメント崩し</h2>
     <p class="q">「待機画面、コメントがなかなか来ない…」を、ゲームで解決。</p>
     <p>コメントが来るたびに玉が1つ増えて、画面をおおうブロックを壊していく。みんなでコメントするほど壁が崩れて、配信画面が見えてくる。最後はボス戦。</p>
@@ -103,16 +103,17 @@ nav{display:flex;gap:22px}
 #cards .im{flex:1;min-height:max(200px,16.7vw);background:var(--b) center/cover}
 #cards .h .im{min-height:max(200px,25vw)}
 #cards .tall .im{background-size:contain;background-repeat:no-repeat;margin:20px 0 0}
-#cards .x{padding:18px 20px 22px}
+#cards .x{padding:16px 20px 22px}
+#cards .k{display:inline-block;background:var(--f,var(--ink));color:var(--b);font-weight:700;font-size:15px;line-height:1.5;padding:3px 11px;margin-bottom:10px}
 #cards h3{font-size:clamp(20px,2.2vw,30px)}
 #cards .no .x{margin-top:auto}
 #cards .no h3{font-size:clamp(28px,3.6vw,48px)}
-#cards p{margin-top:4px;font-weight:700;font-size:15px}
+#cards p{margin-top:4px;text-wrap:balance;word-break:auto-phrase;font-weight:700;font-size:15px}
 #cards a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
-@media(max-width:860px){#cards a,#cards .c,#cards .h{grid-column:span 6}#cards .w{grid-column:span 12}}
+@media(max-width:860px){#cards a,#cards .c,#cards .h{grid-column:span 6}#cards .w,#cards .l{grid-column:span 12}}
 @media(max-width:520px){#cards a,#cards .c,#cards .h,#cards .w{grid-column:span 12;min-height:0}#cards .no{min-height:150px}}
 .g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:12px 32px;padding-block:clamp(28px,4vw,56px);background:var(--b);color:var(--f,var(--ink))}
-.g>h3{font-size:clamp(30px,4.4vw,60px)}
+.g h3{font-size:clamp(28px,3.5vw,48px)}.g div p{margin-top:10px;font-weight:700;max-width:20em}
 .g ul{list-style:none;margin:0;padding:0}
 .g li>*{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding-block:12px;border-top:3px solid currentColor;text-decoration:none;min-height:96px}
 .g i{height:74px;background:#0002 center/cover}
@@ -132,7 +133,7 @@ nav{display:flex;gap:22px}
 .ninja{background:#1b2c4b;color:#fff3d8;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);align-items:stretch}
 .ninja div.t{padding-block:36px;align-self:end}
 .ninja h2{writing-mode:vertical-rl;font-size:clamp(44px,7vw,84px);margin-bottom:24px}
-.ninja p{max-width:18em}
+.ninja p{max-width:18em}.ninja .bg{display:inline-block;background:#fff3d8;color:#1b2c4b;font-weight:700;padding:3px 11px;margin-bottom:18px}
 #ninja{height:min(74vh,640px);min-height:440px}
 #ninja>a{display:grid;place-items:center;height:100%;background:url(img/ninja.webp) center/cover;font-weight:700}
 #ninja>a span{background:#ffd21f;color:var(--ink);padding:12px 22px}
@@ -148,7 +149,7 @@ footer .big a:hover{color:#fff}
 footer small{display:block;margin-top:28px;font-size:14px}
 </style>
 <section class="ninja" id="shinobi">
-  <div class="t pad"><h2>車窓の忍者</h2><p>大晦日。おばあちゃんちに着くまで、窓の外をながめる。</p></div>
+  <div class="t pad"><p class="bg">ブラウザゲーム</p><h2>車窓の忍者</h2><p>大晦日。おばあちゃんちに着くまで、窓の外をながめる。</p></div>
   <div id="ninja" title="車窓の忍者"><a href="ninja/"><span>窓の外をながめる</span></a></div>
 </section>
 </main>
@@ -204,27 +205,34 @@ document.fonts.load('40px "Dela Gothic One"','ぴろしき。').then(f=>{if(f.le
 
 const BP='https://pirosikippp.booth.pm/items/',GH='https://pirosikippp.github.io/';
 /* 作品はここに1件足すだけで、カードと系統別の両方に出る */
-const KINDS=[['配信ツール','#15110f','#fff'],['ゲーム','#ffd21f','#15110f'],['動画・サムネ','#2f6bff','#fff'],['アプリ','#fff','#15110f']];
+const KINDS=[
+ ['わんコメツール','コメントアプリ「わんコメ」に入れて、配信画面に出す。','#15110f','#fff'],
+ ['ブラウザゲーム','入れるものなし。開いたらすぐ遊べる。','#ffd21f','#15110f'],
+ ['OBSツール','配信ソフトOBSの画面に足して使う。','#ff3d8b','#15110f'],
+ ['制作ツール','サムネ、アイコン、動画の動きを作る。ブラウザで使える。','#2f6bff','#fff'],
+ ['アプリ','ふだん使いのもの。','#fff','#15110f']];
+/* t=カードに出す種類の名前(なければ系統の名前) */
 const WORKS=[
- {n:'コメント崩し',k:0,p:'コメントするたび玉が増える！',i:'kuzushi',u:BP+'9358552',b:'#4a1263',f:'#fff',c:'h',go:'BOOTH'},
- {n:'ボヨンバトル',k:1,p:'弾んで、ぶつけて、落としあえ！',i:'boyon',u:GH+'boyon-battle/',b:'#ffd21f',c:'w',go:'遊ぶ'},
- {n:'勝手に五七五',k:0,p:'迷惑な話です。',i:'575',u:BP+'9015858',b:'#24365c',f:'#fff',c:'tall',go:'BOOTH'},
- {n:'サイレントナイト',k:1,p:'男だけがわかる空気感。',i:'silent',u:GH+'seiya-no-shobenki/',b:'#0f5a44',f:'#fff',c:'w',go:'遊ぶ'},
- {n:'車窓の忍者',k:1,p:'大晦日。窓の外をながめる。',u:'ninja/',i:'ninja',b:'#211a2b',f:'#fff3d8',go:'遊ぶ'},
- {n:'コメントスロット',k:0,p:'コメントした3人がそろうと、回る。',i:'slot',u:BP+'9001638',b:'#111',f:'#fff',go:'BOOTH'},
- {n:'外郎売チャレンジ',k:1,p:'噛まずに言えたら大喝采！',i:'uirou',u:GH+'uirouri-test/',b:'#ffd0dd',go:'声を出す'},
- {n:'コメント参加型大喜利',k:0,p:'コメントで答えて、めくって、投票！',i:'ogiri',u:BP+'9001240',b:'#f3dcfb',go:'BOOTH'},
- {n:'モーションレシピ',k:2,p:'Premiere Proの動きと文字を作る。',i:'motion',u:GH+'motion-recipe/',b:'#d9b36a',go:'使う'},
- {n:'LiveSched',k:3,p:'登録したチャンネルの配信予定を見やすく。',u:'livesched.html',i:'livesched',b:'#5b2bb5',f:'#fff',go:'ひらく'},
- {n:'Thumbra',k:2,p:'サムネイルを作る。試用版。',i:'thumbra',u:'https://thumbnail-studio.thumbra.workers.dev/',b:'#2f6bff',f:'#fff',go:'試す'},
- {n:'Disこん！',k:0,p:'好きなアイコンが、Discordの声で動く。',i:'discon',u:GH+'discon/',b:'#ff3d8b',c:'h',go:'使う'},
- {n:'すっとパッド',k:3,p:'画面の端から、すっと出す。',i:'suttopad',u:'suttopad.html',b:'#d8efe6',c:'h',go:'使う'}];
+ {n:'コメント崩し',k:0,p:'コメントで玉が増えて、ブロックを壊す待機画面。',i:'kuzushi',u:BP+'9358552',b:'#4a1263',f:'#fff',go:'BOOTH'},
+ {n:'勝手に五七五',k:0,p:'コメントを拾って、勝手に一句詠む掛け軸。',i:'575',u:BP+'9015858',b:'#24365c',f:'#fff',c:'tall',go:'BOOTH'},
+ {n:'コメントスロット',k:0,p:'コメントした3人がそろうと回る、待機画面のスロット。',i:'slot',u:BP+'9001638',b:'#111',f:'#fff',go:'BOOTH'},
+ {n:'コメント参加型大喜利',k:0,p:'リスナーがコメントで答えて、投票する。',i:'ogiri',u:BP+'9001240',b:'#f3dcfb',go:'BOOTH'},
+ {n:'ボヨンバトル',k:1,p:'弾む玉をぶつけて、落としあう対戦。',i:'boyon',u:GH+'boyon-battle/',b:'#ffd21f',c:'w',go:'遊ぶ'},
+ {n:'車窓の忍者',k:1,p:'窓の外を走る忍者をながめる。',u:'ninja/',i:'ninja',b:'#211a2b',f:'#fff3d8',go:'遊ぶ'},
+ {n:'外郎売チャレンジ',k:1,p:'早口言葉を声に出して、採点してもらう。',i:'uirou',u:GH+'uirouri-test/',b:'#ffd0dd',go:'遊ぶ'},
+ {n:'サイレントナイト',k:1,p:'となりに立たないように、小便器を埋めていく対戦。',i:'silent',u:GH+'seiya-no-shobenki/',b:'#0f5a44',f:'#fff',c:'w',go:'遊ぶ'},
+ {n:'Disこん！',k:2,p:'好きなアイコンを、Discordの声に合わせて動かす。',i:'discon',u:GH+'discon/',b:'#ff3d8b',go:'使う'},
+ {n:'Thumbra',k:3,t:'サムネ作成ツール',p:'動画編集ソフトの感覚で、サムネイルを作る。',i:'thumbra',u:'https://thumbnail-studio.thumbra.workers.dev/',b:'#2f6bff',f:'#fff',go:'使う'},
+ {n:'アイコンリング',k:3,t:'アイコン作成ツール',p:'アイコンに枠をつける。髪をはみ出させることもできる。',i:'ring',u:'https://thumbnail-studio.thumbra.workers.dev/style/ring/',b:'#f4efe4',go:'使う'},
+ {n:'モーションレシピ',k:3,t:'Premiere Proツール',p:'テロップや素材の動きと、文字の見た目を作る。',i:'motion',u:GH+'motion-recipe/',b:'#d9b36a',go:'使う'},
+ {n:'LiveSched',k:4,t:'配信予定アプリ',p:'登録したYouTubeチャンネルの配信予定をまとめて見る。',u:'livesched.html',i:'livesched',b:'#5b2bb5',f:'#fff',go:'ひらく'},
+ {n:'すっとパッド',k:4,t:'Androidアプリ',p:'画面の端から出す、アプリのランチャー。',i:'suttopad',u:'suttopad.html',b:'#d8efe6',c:'l',go:'使う'}];
 const wrap=(w,cls,h)=>w.u?`<a class="${cls}" style="--b:${w.b};--f:${w.f||'#15110f'}" href="${w.u}">${h}</a>`:`<div class="c ${cls}" style="--b:${w.b};--f:${w.f||'#15110f'}">${h}</div>`;
 const bg=w=>w.i?`background-image:url(img/${w.i}.webp)`:`background:${w.b}`;
 const cards=document.getElementById('cards'),kinds=document.getElementById('kinds'),vc=document.getElementById('vCard'),vk=document.getElementById('vKind');
 /* 代表作は上で大きく出しているので、カードでは省く */
-cards.innerHTML=WORKS.slice(1).map(w=>wrap(w,(w.c||'')+(w.i?'':' no'),(w.i?`<div class="im" style="${bg(w)}"></div>`:'')+`<div class="x"><h3>${w.n}</h3><p>${w.p}</p></div>`)).join('');
-kinds.innerHTML=KINDS.map((k,i)=>`<div class="g pad" style="--b:${k[1]};--f:${k[2]}"><h3>${k[0]}</h3><ul>${WORKS.filter(w=>w.k===i).map(w=>{const h=`<i style="${bg(w)}"></i><span><b>${w.n}</b>${w.p}</span><em>${w.go}</em>`;return `<li>${w.u?`<a href="${w.u}">${h}</a>`:`<div>${h}</div>`}</li>`}).join('')}</ul></div>`).join('');
+cards.innerHTML=WORKS.slice(1).map(w=>wrap(w,(w.c||'')+(w.i?'':' no'),(w.i?`<div class="im" style="${bg(w)}"></div>`:'')+`<div class="x"><span class="k">${w.t||KINDS[w.k][0]}</span><h3>${w.n}</h3><p>${w.p}</p></div>`)).join('');
+kinds.innerHTML=KINDS.map((k,i)=>`<div class="g pad" style="--b:${k[2]};--f:${k[3]}"><div><h3>${k[0]}</h3><p>${k[1]}</p></div><ul>${WORKS.filter(w=>w.k===i).map(w=>{const h=`<i style="${bg(w)}"></i><span><b>${w.n}</b>${w.p}</span><em>${w.go}</em>`;return `<li>${w.u?`<a href="${w.u}">${h}</a>`:`<div>${h}</div>`}</li>`}).join('')}</ul></div>`).join('');
 const view=k=>{cards.hidden=k;kinds.hidden=!k;vc.setAttribute('aria-pressed',!k);vk.setAttribute('aria-pressed',k)};
 vc.onclick=()=>view(false);vk.onclick=()=>view(true);
 }
