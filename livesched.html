@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiveSched</title>
+<meta name="description" content="登録したYouTubeチャンネルの配信予定を、まとめて見られます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LiveSched">
+<meta property="og:description" content="登録したYouTubeチャンネルの配信予定を、まとめて見られます。">
+<meta property="og:url" content="https://pirosikippp.github.io/livesched.html">
+<meta property="og:image" content="https://pirosikippp.github.io/img/og-livesched.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/me.webp">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>
+:root{--ink:#15110f;--mint:#5b2bb5;--y:#ffd21f}
+*{box-sizing:border-box;min-width:0}
+body{color-scheme:light;margin:0;background:var(--mint);color:#fff;font:500 16px/1.75 "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{font-family:"Dela Gothic One","Noto Sans CJK JP",sans-serif;font-weight:400;line-height:1.2;word-break:auto-phrase}h1{word-break:keep-all}
+h1{font-size:clamp(44px,8vw,92px)}h2{font-size:clamp(28px,4vw,46px);margin-bottom:22px}h3{font-size:21px;margin-bottom:6px}
+a{color:inherit}img{display:block;width:100%}
+.pad{padding-inline:max(16px,4vw)}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;background:var(--ink);color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.btn:hover{background:var(--y);color:var(--ink)}
+:focus-visible{outline:4px solid #2f6bff;outline-offset:3px}
+.bar{background:var(--ink);color:#fff}.bar a{display:inline-flex;min-height:52px;align-items:center;font-weight:700;text-decoration:none}.bar a:hover{color:var(--y)}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.top .t{padding-block:36px}.top .t p{font-weight:700;margin:12px 0 24px;font-size:18px}.top small{display:block;margin-top:14px;font-size:14px}
+.top img{height:100%;min-height:360px;object-fit:cover;object-position:60% 50%}
+section{padding-block:clamp(40px,6vw,76px)}
+.how{background:var(--y)}.how div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.put{background:var(--ink);color:#fff}.how,.ok{color:var(--ink)}
+.put ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.put li{background:#fff;color:var(--ink);font-weight:700;padding:10px 18px}
+.put p{margin-top:22px;max-width:44em}
+.ok{background:#fff}.ok dl>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 28px;padding-block:16px;border-top:3px solid var(--ink)}.ok dt{font-weight:700}.ok .no{margin-top:20px;font-weight:700}
+ol{margin:0;padding-left:1.4em;max-width:44em}li{margin-bottom:8px}
+@media(max-width:760px){.top,.how div,.ok dl>div{grid-template-columns:minmax(0,1fr)}.top img{min-height:0;aspect-ratio:3/2}}
+</style>
+</head>
+<body>
+<div class="bar pad"><a href="index.html">ぴろしき。のページへ</a></div>
+<div class="top"><div class="t pad"><h1>Live<wbr>Sched</h1><p>登録したYouTubeチャンネルの配信予定を、まとめて見られます。</p><a class="btn" href="https://liveschedforweb.netlify.app/">ブラウザで使う</a><small>無料／会員登録なし／Android版は準備中</small></div><img src="img/livesched.webp" alt="配信予定が並んだ画面の絵"></div>
+<section class="how pad"><h2>使い方</h2><div>
+<article><h3>チャンネルを足す</h3><p>@から始まるハンドルか、YouTubeのURLを入れます。</p></article>
+<article><h3>予定を見る</h3><p>チャンネルごとの表示と、全部まとめた表示を切り替えられます。</p></article>
+<article><h3>記念日も入れる</h3><p>デビュー日や誕生日をチャンネルに登録しておけます。</p></article>
+</div></section>
+<section class="ok pad"><h2>Web版とAndroid版</h2><dl>
+<div><dt>Web版(公開中)</dt><dd>パソコンでもスマホでも、ブラウザで開けば使えます。ホーム画面にも追加できます。通知はありません。</dd></div>
+<div><dt>Android版(準備中)</dt><dd>配信の10分前・30分前・1時間前に通知できます。チャンネルごとに選べます。</dd></div>
+<div><dt>データの引っ越し</dt><dd>登録したチャンネルと記念日をファイルに書き出して、もう片方で読み込めます。</dd></div>
+</dl></section>
+<section class="put pad"><h2>データの扱い</h2><p>登録したチャンネルや記念日は、使っている端末の中だけに保存します。ぴろしき。には届きません。広告もアクセス解析も入れていません。</p><p>YouTube API Servicesを使った個人制作の非公式アプリです。このページの絵は架空の画面です。YouTube、Googleとは関係ありません。表示される予定の正確さは保証できません。</p></section>
+<div class="bar pad"><a href="https://x.com/pirosikippp">困ったときは X @pirosikippp へ</a></div>
+</body>
+</html>
